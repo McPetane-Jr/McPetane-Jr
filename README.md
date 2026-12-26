@@ -1,7 +1,10 @@
 ## Hi there 👋
-My name is Pride Mnisi, a Computer Science Student at the University of the Western Cape, taking both math and physics as electives.
-My interests include robotics, ML/AI engineer, computer vision and high-performance computing. Tune in for some of the cool stuff I have coming...
 
+My name is **Pride Mnisi**, a Computer Science student at the **University of the Western Cape**, taking both mathematics and physics as electives.
+
+My interests include **robotics**, **ML/AI engineering**, **computer vision**, and **high-performance computing**. Tune in for some of the cool stuff I have coming...
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/)
 
 <!--
 **McPetane-Jr/McPetane-Jr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
