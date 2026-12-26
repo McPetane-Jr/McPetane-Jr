@@ -4,7 +4,7 @@ My name is **Pride Mnisi**, a Computer Science student at the **University of th
 
 My interests include **robotics**, **ML/AI engineering**, **computer vision**, and **high-performance computing**. Tune in for some of the cool stuff I have coming...
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pride-mnisi-612825376/)
 
 <!--
 **McPetane-Jr/McPetane-Jr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
